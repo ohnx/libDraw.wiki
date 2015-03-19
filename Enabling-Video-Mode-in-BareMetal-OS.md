@@ -1,6 +1,10 @@
 #Enable Video mode in BareMetal-OS
-Enabling video in BareMetal-OS is actually something in the bootloader, Pure64.
-Go into the Pure64/src directory and edit the file `sysvar.asm`
+Naturally, a graphics library **needs** video to draw things.
+
+Here's a guide on how to enable video mode in Pure64/BareMetal-OS
+
+Go into the Pure64/src directory and edit the file `sysvar.asm`.
+
 Line 11 should read
 ```
 cfg_vesa:               db 0    ; By default VESA is disabled. Set to 1 to enable.
